@@ -30,7 +30,7 @@ dependencies:
   provider: ^6.1.5+1
   settings_ui: ^4.0.2
   shared_preferences: ^2.5.3
-  talker: ^4.9.3
+  talker: ^5.3.0
   talker_bloc_logger: ^4.9.3
   reactive_forms: ^18.0.1
 
