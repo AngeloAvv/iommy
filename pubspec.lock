@@ -245,18 +245,18 @@ packages:
     dependency: "direct main"
     description:
       name: dart_mapper
-      sha256: "611784b33b3d0015b05f823158b0269654f46979babac98c1872ec1923bf808d"
+      sha256: "3d35355ed784fdb4e4e8b0b563109397804c2b30c282fb4b0b4bad4422813c16"
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.2"
+    version: "1.2.0"
   dart_mapper_generator:
     dependency: "direct dev"
     description:
       name: dart_mapper_generator
-      sha256: "3a1c5885c72f3e63c7221b50d01f1d84698b96b1bb14f9d1ba5d588893e690c0"
+      sha256: b288dcb3da5608833bd6cf46911c63ab1d1f4b654fdf768f2c5dac2fde4943da
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.2"
+    version: "1.2.0"
   dart_style:
     dependency: transitive
     description:
